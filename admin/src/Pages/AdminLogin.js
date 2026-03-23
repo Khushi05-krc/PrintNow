@@ -9,7 +9,7 @@ const [password, setPassword] = useState("");
 const navigate = useNavigate();
 
 
-// 🔥 If admin already logged in → go to dashboard
+// 
 useEffect(() => {
 const admin = sessionStorage.getItem("admin");
 if (admin) {
